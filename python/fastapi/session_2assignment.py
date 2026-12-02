@@ -26,8 +26,6 @@ class ExperimentRun(BaseModel):
 data1 = {
     "experiment_name": "testrun1",
     "parent_run_id": None,
-    
-
 }
 
 data2 = {
