@@ -48,5 +48,35 @@
     "weight": 75,
     "bmi": 31.22,
     "verdict": "Obese"
+  },
+  "P006": {
+    "name": "Dhruv",
+    "city": "Gurugram",
+    "age": 25,
+    "gender": "male",
+    "height": 173.0,
+    "weight": 69.0,
+    "bmi": 0.0,
+    "verdict": "Underweight"
+  },
+  "P007": {
+    "name": "Dhruv Mehta",
+    "city": "Gurugram",
+    "age": 25,
+    "gender": "male",
+    "height": 173.0,
+    "weight": 69.0,
+    "bmi": 0.0,
+    "verdict": "Underweight"
+  },
+  "P008": {
+    "name": "Dhruv Mehta",
+    "city": "Gurugram",
+    "age": 25,
+    "gender": "male",
+    "height": 1.73,
+    "weight": 69.0,
+    "bmi": 23.05,
+    "verdict": "Normal/Healthy Weight"
   }
 }

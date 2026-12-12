@@ -1,0 +1,56 @@
+[
+    {
+        "id": "8b08ee73-726c-4aac-a3fb-f2cb7a794a2a",
+        "name": "Aarav Sharma",
+        "date_of_birth": "2003-04-12",
+        "GPA": 8.7,
+        "course": "Computer Science",
+        "department": "Engineering",
+        "fees_paid": true
+    },
+    {
+        "id": "5341e7f2-d775-4174-b631-aa09f4257b94",
+        "name": "Diya Patel",
+        "date_of_birth": "2002-11-23",
+        "GPA": 9.1,
+        "course": "Data Science",
+        "department": "Computer Science",
+        "fees_paid": true
+    },
+    {
+        "id": "3895d726-ee3a-4ca2-91fd-29fee06ac142",
+        "name": "Kabir Mehta",
+        "date_of_birth": "2004-02-08",
+        "GPA": 7.8,
+        "course": null,
+        "department": "Information Technology",
+        "fees_paid": false
+    },
+    {
+        "id": "e58b1aff-a29c-4c16-8325-5ef07906fa65",
+        "name": "Ananya Rao",
+        "date_of_birth": "2003-07-19",
+        "GPA": 8.4,
+        "course": "Artificial Intelligence",
+        "department": "Engineering",
+        "fees_paid": true
+    },
+    {
+        "id": "15de63f1-3373-4b6b-baac-266a9dd1a0e9",
+        "name": "Rohan Kulkarni",
+        "date_of_birth": "2002-09-05",
+        "GPA": 7.2,
+        "course": "Cyber Security",
+        "department": "Computer Science",
+        "fees_paid": false
+    },
+    {
+        "id": "ea7d27e4-18c6-4e77-aa36-b0ffe4b0a29d",
+        "name": "Meera Nair",
+        "date_of_birth": "2003-12-30",
+        "GPA": 9.3,
+        "course": "Cloud Computing",
+        "department": "Information Technology",
+        "fees_paid": true
+    }
+]

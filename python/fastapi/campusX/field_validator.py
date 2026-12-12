@@ -64,3 +64,9 @@ def insert_patient_data(patient: Patient):
 patient1 = Patient(**patient_info)
 
 insert_patient_data(patient1)
+
+from pydantic import BaseModel, field_validator, model_validator, computed_field
+
+class User(BaseModel):
+    username: str
+

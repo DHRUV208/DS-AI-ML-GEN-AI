@@ -4,6 +4,7 @@ class Address(BaseModel):
     state: str
     pin: str
 
+
 class Patient(BaseModel):
     name: str
     gender: str
@@ -44,7 +45,4 @@ d2 = {"banana": 30, "orange": 25, "grapes": 40}
 # If a key exists in both dictionaries, add their values.
 
 
-from pydantic import BaseModel, ValidationError
 
-class Students(BaseModel):
-    
